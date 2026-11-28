@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.5.2
+
+MQTT contract version 7, unchanged. Built on `pytuya-pilot-wire` 0.5.2, **from PyPI**.
+
+- The library is installed from PyPI (`pytuya-pilot-wire[sharing,lan,developer,mqtt]==0.5.2`,
+  pinned in `pyproject.toml`) instead of a tarball of its git tag. Its code is the same as 0.5.1:
+  no change of behaviour.
+
 ## 0.5.1
 
 MQTT contract version 7, unchanged. Built on `pytuya-pilot-wire` 0.5.1, pinned by tag.

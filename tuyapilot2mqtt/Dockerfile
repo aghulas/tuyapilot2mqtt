@@ -3,14 +3,11 @@ FROM ${BUILD_FROM}
 
 WORKDIR /app
 
-# pytuya-pilot-wire holds everything that knows Tuya. It is not on PyPI yet: pinned here by tag
-# of its repository (a tarball, so the image needs no git).
-ARG PYTUYA_PILOT_WIRE_REF="v0.5.1"
+# pytuya-pilot-wire holds everything that knows Tuya. It comes from PyPI, at the version pinned in
+# pyproject.toml.
 COPY pyproject.toml /app/
 COPY src /app/src
-RUN pip install --no-cache-dir \
-       "pytuya-pilot-wire[sharing,lan,developer,mqtt] @ https://github.com/aghulas/pytuya-pilot-wire/archive/refs/tags/${PYTUYA_PILOT_WIRE_REF}.tar.gz" \
-    && pip install --no-cache-dir /app \
+RUN pip install --no-cache-dir /app \
     && rm -rf /app/src /app/pyproject.toml /app/build
 
 COPY run.sh /run.sh
