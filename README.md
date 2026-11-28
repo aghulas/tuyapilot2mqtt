@@ -64,7 +64,7 @@ policy of the version (`bridge.py`).
 ## Development
 
 ```bash
-python3 -m venv .venv && .venv/bin/pip install "pytuya-pilot-wire[sharing,lan,developer,mqtt] @ git+https://github.com/aghulas/pytuya-pilot-wire@v0.3.0" -e "./tuyapilot2mqtt[dev]"
+python3 -m venv .venv && .venv/bin/pip install "pytuya-pilot-wire[sharing,lan,developer,mqtt] @ git+https://github.com/aghulas/pytuya-pilot-wire@v0.5.1" -e "./tuyapilot2mqtt[dev]"
 ```
 
 The library version is the tag pinned by `PYTUYA_PILOT_WIRE_REF` in
